@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you refer to this workflow, please acknowledge the author and the repository revision used."
+title: "From Schematic to Gerber: A Reusable AI-Assisted PCB Workflow"
+type: software
+authors:
+  - family-names: "Mohamed"
+    given-names: "Ahmed Reda"
+url: "https://engineeringnexus.org/"
+abstract: "A reusable PCB design master prompt, usage guidance, and a worked sixteen-channel sensor-board example with editable CAD data and archived verification/export evidence."

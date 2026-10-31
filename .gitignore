@@ -1,0 +1,13 @@
+# KiCad local settings, locks, and backups
+*.kicad_prl
+*.lck
+*-backups/
+_autosave-*
+*.bak
+
+# Editor/OS and Python cache files
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.venv/
