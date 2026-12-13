@@ -2,11 +2,9 @@
 
 ![Reusable AI-assisted PCB workflow](docs/assets/workflow-banner.png)
 
-**A practical guide to using the [Generic AI PCB Design Master Prompt](prompts/Generic_AI_PCB_Design_Master_Prompt_V01.md), followed by a worked 16-FSR board example.**
+Start with the [generic PCB design master prompt](prompts/Generic_AI_PCB_Design_Master_Prompt_V01.md), then follow a **16-port data acquisition (DAQ)** example from schematic review to manufacturing export.
 
-Prepared by **Dr. Ahmed Reda Mohamed**.
-
-[Start with the prompt](prompts/Generic_AI_PCB_Design_Master_Prompt_V01.md) · [How to use it](docs/using-the-master-prompt.md) · [16-FSR example](#3-worked-example-16-fsr-sensor-board)
+[▶ Watch the 94-second demonstration](https://www.youtube.com/watch?v=vrmiRPVxdkQ) · [Research platform](https://research-platform-eta-two.vercel.app/) · [Usage guide](docs/using-the-master-prompt.md) · [DAQ configuration](examples/16-port-daq.md)
 
 ## 1. What the reusable master prompt does
 
@@ -47,11 +45,35 @@ Report assumptions, completed checks, and unresolved items accurately.
 
 The [usage guide](docs/using-the-master-prompt.md) explains which inputs to prepare and what to review at each step.
 
-## 3. Worked example: 16-FSR sensor board
+## 3. Worked example — 16 sensor input ports
 
-The example applies this workflow to a carrier for 16 force-sensitive resistors, a Seeed Studio XIAO nRF52840 Sense Plus, and a CD74HC4067 multiplexer module.
+The demonstration follows a **75 × 60 mm, two-layer carrier**. A CD74HC4067 module selects one of sixteen analog input ports (S1–S16) at a time. The selected signal goes to the ADC on a Seeed Studio XIAO nRF52840 Sense Plus. The ports share one measurement path.
 
-The complete example package, including native KiCad files, reference 3D models, verification reports, and manufacturing exports, is prepared for a separate upload.
+[Use the example configuration](examples/16-port-daq.md) to adapt the master prompt. The video shows how to align the connectors, group the passives, preserve USB and antenna clearance, and route both copper layers.
+
+| Video chapter | What to inspect |
+|---|---|
+| [00:00 · Applications](https://www.youtube.com/watch?v=vrmiRPVxdkQ&t=0s) | Identify the sensor interface each application needs. |
+| [00:10 · Schematic](https://www.youtube.com/watch?v=vrmiRPVxdkQ&t=10s) | Trace each port through the multiplexer to the ADC. |
+| [00:24 · Placement](https://www.youtube.com/watch?v=vrmiRPVxdkQ&t=24s) | Check connector access and module orientation. |
+| [00:50 · Routing](https://www.youtube.com/watch?v=vrmiRPVxdkQ&t=50s) | Inspect trace widths, clearances and the antenna keepout. |
+| [01:09 · Verification](https://www.youtube.com/watch?v=vrmiRPVxdkQ&t=69s) | Compare the schematic and PCB connections and review the design rules. |
+| [01:20 · Fabrication](https://www.youtube.com/watch?v=vrmiRPVxdkQ&t=80s) | Review Gerber layers and drill alignment before ordering. |
+
+The video reports zero DRC violations and zero unconnected pads for the illustrated layout. These checks cover layout rules and connectivity. Sensor performance and electrical safety require separate validation.
+
+## 4. Adapting the workflow
+
+| Application | What changes in the design brief |
+|---|---|
+| ECG and EEG | Specify the biopotential front end, patient protection, isolation and channel timing. |
+| PPG and spectroscopy | Define the light source, detector readout, gain and acquisition timing. |
+| Prosthetic arms and legs, gait analysis and smart insoles | Define sensor excitation, calibration, connector placement and scan rate. |
+| Air and water quality | Specify the probe interface, signal range, calibration and environmental protection. |
+
+These are potential uses of the workflow. Each requires a suitable interface. The example carrier has not been validated for direct patient connection.
+
+This repository provides the prompt, documentation and example brief. Native KiCad projects, test reports and production files are outside this release.
 
 ## Author and attribution
 

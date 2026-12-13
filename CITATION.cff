@@ -5,5 +5,6 @@ type: software
 authors:
   - family-names: "Mohamed"
     given-names: "Ahmed Reda"
-url: "https://engineeringnexus.org/"
-abstract: "A reusable PCB design master prompt, usage guidance, and a worked sixteen-channel sensor-board example with editable CAD data and archived verification/export evidence."
+url: "https://research-platform-eta-two.vercel.app/"
+repository-code: "https://github.com/Ahmed-Reda-SILO/AI-PCB-Workflow"
+abstract: "A reusable AI-assisted PCB design prompt and a 16-port data acquisition example covering schematic review, placement, routing, verification and manufacturing export."
