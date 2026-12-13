@@ -4,6 +4,8 @@ Use this prompt with a different circuit each time. Complete the project fields,
 
 The prompt covers schematic capture or import, footprint verification, placement, routing, checks, and manufacturing exports. Execution requires access to suitable EDA and routing tools. A text response alone cannot produce or validate a PCB.
 
+See the [16-port DAQ example](../examples/16-port-daq.md) for a sample configuration.
+
 ---
 
 ## MASTER PROMPT START

@@ -2,6 +2,8 @@
 
 Start with [the master prompt](../prompts/Generic_AI_PCB_Design_Master_Prompt_V01.md). Its configuration changes with the circuit; its stage structure stays reusable.
 
+For a starting point, copy the [16-port DAQ configuration](../examples/16-port-daq.md) into the matching fields and supply your own circuit files.
+
 ## Prepare the circuit inputs
 
 Supply the authoritative native schematic/project if available. A legible circuit image or PDF can also be used, but unclear junctions, hidden power pins, and labels must be resolved during transcription.
